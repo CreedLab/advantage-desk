@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact — Advantage Desk</title>
+  <meta name="description" content="Book a free AI audit. See exactly what's costing your business money — and how quickly AI can fix it.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<nav class="n">
+  <div class="n-i">
+    <a href="index.html" class="n-logo">Advantage<span class="n-logo-accent">Desk</span></a>
+    <div style="flex:1"></div>
+    <div class="n-links">
+      <a href="services.html" class="n-lk">Services</a>
+      <a href="pricing.html" class="n-lk">Pricing</a>
+      <a href="about.html" class="n-lk">About</a>
+      <a href="contact.html" class="n-lk active">Contact</a>
+    </div>
+    <div class="n-ct">
+      <a href="contact.html" class="b bp bsm-bl" style="display:none;">Book Free Audit</a>
+    </div>
+    <button class="n-mt" onclick="toggleMobile()"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<div class="mn" id="mobileMenu">
+  <button class="mc" onclick="toggleMobile()">×</button>
+  <a href="services.html" class="n-lk">Services</a>
+  <a href="pricing.html" class="n-lk">Pricing</a>
+  <a href="about.html" class="n-lk">About</a>
+  <a href="contact.html" class="n-lk">Contact</a>
+  <div class="n-ct"><a href="contact.html" class="b bp" style="width:100%;justify-content:center;">Book Free Audit</a></div>
+</div>
+
+<section class="contact-section">
+  <div class="c">
+    <div class="sh r" style="margin-bottom:48px;">
+      <div class="se">Get Started</div>
+      <h1 class="st">Book Your <span style="color:var(--orange);">Free AI Audit</span></h1>
+      <p class="sd">No sales pitch. No pressure. Just an honest look at what's costing your business money — and how quickly AI can fix it.</p>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-info r">
+        <p class="contact-tagline">In 30 minutes, we'll analyze your call volume, missed call rate, and conversion opportunities. You'll walk away with concrete numbers — free.</p>
+        <div class="contact-methods">
+          <div class="contact-method">
+            <div class="contact-method-icon">📧</div>
+            <div>
+              <div class="contact-method-label">Email</div>
+              <div class="contact-method-value">hello@advantagedesk.com</div>
+            </div>
+          </div>
+          <div class="contact-method">
+            <div class="contact-method-icon">📍</div>
+            <div>
+              <div class="contact-method-label">Location</div>
+              <div class="contact-method-value">Rehoboth Beach, Delaware</div>
+            </div>
+          </div>
+          <div class="contact-method">
+            <div class="contact-method-icon">⏰</div>
+            <div>
+              <div class="contact-method-label">Response Time</div>
+              <div class="contact-method-value">Within 2 business hours</div>
+            </div>
+          </div>
+          <div class="contact-method">
+            <div class="contact-method-icon">🌐</div>
+            <div>
+              <div class="contact-method-label">Service Area</div>
+              <div class="contact-method-value">Nationwide, US-based</div>
+            </div>
+          </div>
+        </div>
+        <div class="contact-audit-box">
+          <div class="contact-audit-box-title">What happens in the free audit?</div>
+          <ul class="audit-steps">
+            <li><span class="n">1.</span> We review your current call volume and missed call rate</li>
+            <li><span class="n">2.</span> Calculate your estimated revenue bleed from lost leads</li>
+            <li><span class="n">3.</span> Recommend the exact AI solution for your business</li>
+            <li><span class="n">4.</span> Give you a clear pricing recommendation — no hidden fees</li>
+          </ul>
+        </div>
+      </div>
+      <div class="contact-form-wrapper r">
+        <form id="contactForm" onsubmit="handleSubmit(event)">
+          <div class="form-row">
+            <div class="form-group">
+              <label class="form-label" for="firstName">First Name *</label>
+              <input type="text" id="firstName" name="firstName" class="form-input" required placeholder="Sarah">
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="lastName">Last Name *</label>
+              <input type="text" id="lastName" name="lastName" class="form-input" required placeholder="Mitchell">
+            </div>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="email">Business Email *</label>
+            <input type="email" id="email" name="email" class="form-input" required placeholder="sarah@smilecare.com">
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="phone">Phone Number *</label>
+            <input type="tel" id="phone" name="phone" class="form-input" required placeholder="(302) 555-0147">
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="business">Business Name *</label>
+            <input type="text" id="business" name="business" class="form-input" required placeholder="Smile Care Dental">
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="industry">Industry *</label>
+            <select id="industry" name="industry" class="form-select" required>
+              <option value="" disabled selected>Select your industry</option>
+              <option value="medical_dental">Medical / Dental</option>
+              <option value="law">Law Firm</option>
+              <option value="hvac">HVAC / Plumbing / Electrical</option>
+              <option value="real_estate">Real Estate</option>
+              <option value="automotive">Automotive</option>
+              <option value="professional">Professional Services</option>
+              <option value="home_services">Home Services</option>
+              <option value="other">Other</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="employees">Number of Employees</label>
+            <select id="employees" name="employees" class="form-select">
+              <option value="" disabled selected>Select range</option>
+              <option value="1">Just me / Solo</option>
+              <option value="2-5">2–5</option>
+              <option value="6-15">6–15</option>
+              <option value="16-50">16–50</option>
+              <option value="50+">50+</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="message">What's your biggest challenge right now?</label>
+            <textarea id="message" name="message" class="form-textarea" placeholder="e.g., We miss calls when we're with patients. Our voicemail is never checked until end of day..."></textarea>
+          </div>
+          <button type="submit" class="b bp full blg" style="margin-top:8px;" id="submitBtn">Book My Free AI Audit →</button>
+          <p style="font-size:12px;color:var(--gray-400);text-align:center;margin-top:12px;">We'll respond within 2 business hours</p>
+        </form>
+        <div class="form-success" id="formSuccess">
+          <div class="form-success-icon">✅</div>
+          <h3>You're In!</h3>
+          <p style="color:var(--text-muted);margin-top:8px;">We'll reach out within 2 business hours to schedule your free AI audit.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="f">
+  <div class="f-i">
+    <div class="f-logo">Advantage<span class="a">Desk</span></div>
+    <div class="f-copy">© 2026 Advantage Desk LLC. All rights reserved.</div>
+    <div class="f-links">
+      <a href="index.html">Home</a>
+      <a href="services.html">Services</a>
+      <a href="pricing.html">Pricing</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('v'); });
+}, { threshold: 0.1 });
+document.querySelectorAll('.r').forEach(el => observer.observe(el));
+function toggleMobile() { document.getElementById('mobileMenu').classList.toggle('o'); }
+async function handleSubmit(event) {
+  event.preventDefault();
+  const form = document.getElementById('contactForm');
+  const btn = document.getElementById('submitBtn');
+  const fd = new FormData(form);
+  const data = Object.fromEntries(fd);
+  btn.textContent = 'Sending...';
+  btn.disabled = true;
+  try {
+    await fetch('/api/contact', { method:'POST', headers:{'Content-Type':'application/json'}, body: JSON.stringify(data) });
+  } catch {
+    const leads = JSON.parse(localStorage.getItem('ad_leads') || '[]');
+    leads.push({ ...data, ts: new Date().toISOString() });
+    localStorage.setItem('ad_leads', JSON.stringify(leads));
+  }
+  form.style.display = 'none';
+  document.getElementById('formSuccess').classList.add('show');
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pricing — Advantage Desk</title>
+  <meta name="description" content="Transparent pricing for AI voice agents. ANSWER $299/mo, CAPTURE $599/mo, DOMINATE $999/mo. Setup from $497.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<nav class="n">
+  <div class="n-i">
+    <a href="index.html" class="n-logo">Advantage<span class="n-logo-accent">Desk</span></a>
+    <div style="flex:1"></div>
+    <div class="n-links">
+      <a href="services.html" class="n-lk">Services</a>
+      <a href="pricing.html" class="n-lk active">Pricing</a>
+      <a href="about.html" class="n-lk">About</a>
+      <a href="contact.html" class="n-lk">Contact</a>
+    </div>
+    <div class="n-ct">
+      <a href="contact.html" class="b bp bsm-bl">Book Free Audit</a>
+    </div>
+    <button class="n-mt" onclick="toggleMobile()"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<div class="mn" id="mobileMenu">
+  <button class="mc" onclick="toggleMobile()">×</button>
+  <a href="services.html" class="n-lk">Services</a>
+  <a href="pricing.html" class="n-lk">Pricing</a>
+  <a href="about.html" class="n-lk">About</a>
+  <a href="contact.html" class="n-lk">Contact</a>
+  <div class="n-ct"><a href="contact.html" class="b bp" style="width:100%;justify-content:center;">Book Free Audit</a></div>
+</div>
+
+<!-- Hero -->
+<section class="h" style="padding-bottom:64px;">
+  <div class="c">
+    <div class="h-badge">
+      <span class="h-badge-dot"></span>
+      Transparent Pricing — No Hidden Fees
+    </div>
+    <h1 class="h-t">The Right Plan<br>For <span class="o">Every Business</span></h1>
+    <p class="h-s">Setup fee covers your first 30 days of optimization and onboarding. After that, simple monthly pricing. No surprise overages.</p>
+  </div>
+</section>
+
+<!-- Pricing Cards -->
+<section class="pricing-section">
+  <div class="c">
+
+    <!-- Billing toggle -->
+    <div class="toggle-row">
+      <span class="toggle-label on" id="monthlyLbl" onclick="setBilling('monthly')">Monthly</span>
+      <div class="toggle-track" id="billingToggle" onclick="setBilling('annual')"></div>
+      <span class="toggle-label" id="annualLbl" onclick="setBilling('annual')">Annual</span>
+      <span class="save-chip" id="saveChip" style="display:none">Save 20%</span>
+    </div>
+
+    <div class="pricing-grid rs">
+
+      <!-- ANSWER -->
+      <div class="pricing-card">
+        <div class="tier-name">Tier 1</div>
+        <div class="tier-title">ANSWER</div>
+        <div class="tier-tagline">Your AI receptionist. Never miss another call.</div>
+        <div class="price-block">
+          <div class="price-setup">Setup: <strong id="answer-setup">$497</strong></div>
+          <div class="price-month"><strong id="answer-monthly">$299</strong>/mo</div>
+          <div class="price-period" id="answer-period">billed monthly</div>
+        </div>
+        <div class="card-divider"></div>
+        <ul class="card-features">
+          <li>Voice AI receptionist — 24/7</li>
+          <li>500 AI call minutes/month</li>
+          <li>Instant answer, no voicemail hold</li>
+          <li>Appointment booking & scheduling</li>
+          <li>Calendar integration (Google, Calendly)</li>
+          <li>CRM lead capture & call logging</li>
+          <li>Basic reporting dashboard</li>
+          <li>Business hour routing</li>
+          <li>Email support</li>
+        </ul>
+        <a href="contact.html" class="b bout full bsm-bl" style="margin-top:auto;">Get Started →</a>
+      </div>
+
+      <!-- CAPTURE — Featured -->
+      <div class="pricing-card featured">
+        <div class="popular-ribbon">Most Popular</div>
+        <div class="tier-name">Tier 2</div>
+        <div class="tier-title">CAPTURE</div>
+        <div class="tier-tagline">Voice + chatbot + SMS. Convert every visitor.</div>
+        <div class="price-block">
+          <div class="price-setup">Setup: <strong id="capture-setup">$1,497</strong></div>
+          <div class="price-month"><strong id="capture-monthly">$599</strong>/mo</div>
+          <div class="price-period" id="capture-period">billed monthly</div>
+        </div>
+        <div class="card-divider"></div>
+        <ul class="card-features">
+          <li>Everything in ANSWER, plus:</li>
+          <li>Smart chatbot for your website</li>
+          <li>1,500 AI call minutes/month</li>
+          <li>Lead qualification & scoring</li>
+          <li>SMS follow-up sequences</li>
+          <li>Unlimited chatbot conversations</li>
+          <li>Multi-platform integrations</li>
+          <li>Advanced analytics & reporting</li>
+          <li>Priority email & chat support</li>
+        </ul>
+        <a href="contact.html" class="b bp full" style="margin-top:auto;">Get Started →</a>
+      </div>
+
+      <!-- DOMINATE -->
+      <div class="pricing-card">
+        <div class="tier-name">Tier 3</div>
+        <div class="tier-title">DOMINATE</div>
+        <div class="tier-tagline">The full AI suite. Outwork every competitor.</div>
+        <div class="price-block">
+          <div class="price-setup">Setup: <strong id="dominate-setup">$2,497</strong></div>
+          <div class="price-month"><strong id="dominate-monthly">$999</strong>/mo</div>
+          <div class="price-period" id="dominate-period">billed monthly</div>
+        </div>
+        <div class="card-divider"></div>
+        <ul class="card-features">
+          <li>Everything in CAPTURE, plus:</li>
+          <li>Unlimited AI call minutes</li>
+          <li>Multi-agent orchestration</li>
+          <li>Reputation & Retention Engine</li>
+          <li>Automated review generation</li>
+          <li>Proactive client retention outreach</li>
+          <li>Monthly strategy calls</li>
+          <li>Multi-location support</li>
+          <li>Dedicated account manager</li>
+        </ul>
+        <a href="contact.html" class="b bout full bsm-bl" style="margin-top:auto;">Get Started →</a>
+      </div>
+
+    </div>
+
+    <!-- Enterprise row -->
+    <div style="margin-top:24px;">
+      <div class="pricing-card enterprise-card" style="max-width:100%;">
+        <div style="display:grid;grid-template-columns:1fr auto;gap:48px;align-items:center;flex-wrap:wrap;">
+          <div>
+            <div class="tier-name" style="color:#E85D04;">Enterprise</div>
+            <div class="tier-title" style="font-size:2rem;margin-bottom:8px;">Want to Dominate an Entire Market?</div>
+            <div class="tier-tagline" style="min-height:auto;font-size:16px;margin-bottom:0;">Custom AI deployments for multi-location businesses, franchise operations, and serious growth companies.</div>
+          </div>
+          <div style="text-align:right;flex-shrink:0;">
+            <div style="font-size:14px;color:rgba(255,255,255,.5);margin-bottom:4px;">Setup from</div>
+            <div style="font-size:36px;font-weight:900;color:white;letter-spacing:-.03em;" id="enterprise-setup">$5,000+</div>
+            <div style="font-size:14px;color:rgba(255,255,255,.5);margin-bottom:4px;margin-top:8px;">Monthly from</div>
+            <div style="font-size:36px;font-weight:900;color:white;letter-spacing:-.03em;" id="enterprise-monthly">$2,500+</div>
+            <a href="contact.html" class="b bp bsm-bl" style="margin-top:20px;display:inline-flex;">Contact Sales →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Trust strip -->
+    <div style="display:flex;justify-content:center;gap:40px;flex-wrap:wrap;margin-top:48px;text-align:center;">
+      <div style="font-size:14px;color:var(--gray-400);font-weight:600;">✓ No long-term contracts</div>
+      <div style="font-size:14px;color:var(--gray-400);font-weight:600;">✓ 30-day money-back guarantee</div>
+      <div style="font-size:14px;color:var(--gray-400);font-weight:600;">✓ Setup in 48 hours</div>
+      <div style="font-size:14px;color:var(--gray-400);font-weight:600;">✓ Cancel anytime</div>
+    </div>
+  </div>
+</section>
+
+<!-- Feature Comparison Table -->
+<section class="compare-section">
+  <div class="c-sm">
+    <div class="sh">
+      <div class="se">Compare Plans</div>
+      <h2 class="st">What's Included</h2>
+    </div>
+    <table class="compare-table">
+      <thead>
+        <tr>
+          <th>Feature</th>
+          <th class="tier-col">ANSWER<br><span style="font-size:12px;color:var(--gray-400);font-weight:500;">$299/mo</span></th>
+          <th class="tier-col">CAPTURE<br><span style="font-size:12px;color:var(--gray-400);font-weight:500;">$599/mo</span></th>
+          <th class="tier-col">DOMINATE<br><span style="font-size:12px;color:var(--gray-400);font-weight:500;">$999/mo</span></th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>24/7 Voice AI Receptionist</td><td class="yes">✓</td><td class="yes">✓</td><td class="yes">✓</td></tr>
+        <tr><td>AI Call Minutes / Month</td><td style="text-align:center;">500</td><td style="text-align:center;">1,500</td><td style="text-align:center;">Unlimited</td></tr>
+        <tr><td>Instant Answer (no hold)</td><td class="yes">✓</td><td class="yes">✓</td><td class="yes">✓</td></tr>
+        <tr><td>Appointment Booking</td><td class="yes">✓</td><td class="yes">✓</td><td class="yes">✓</td></tr>
+        <tr><td>Calendar Integration</td><td class="yes">✓</td><td class="yes">✓</td><td class="yes">✓</td></tr>
+        <tr><td>CRM Lead Capture</td><td class="yes">✓</td><td class="yes">✓</td><td class="yes">✓</td></tr>
+        <tr><td>Basic Reporting</td><td class="yes">✓</td><td class="yes">✓</td><td class="yes">✓</td></tr>
+        <tr><td>Smart Website Chatbot</td><td class="no">—</td><td class="yes">✓</td><td class="yes">✓</td></tr>
+        <tr><td>Lead Qualification & Scoring</td><td class="no">—</td><td class="yes">✓</td><td class="yes">✓</td></tr>
+        <tr><td>SMS Follow-up Sequences</td><td class="no">—</td><td class="yes">✓</td><td class="yes">✓</td></tr>
+        <tr><td>Unlimited Chatbot Conversations</td><td class="no">—</td><td class="yes">✓</td><td class="yes">✓</td></tr>
+        <tr><td>Advanced Analytics</td><td class="no">—</td><td class="yes">✓</td><td class="yes">✓</td></tr>
+        <tr><td>Multi-Agent Orchestration</td><td class="no">—</td><td class="no">—</td><td class="yes">✓</td></tr>
+        <tr><td>Reputation & Retention Engine</td><td class="no">—</td><td class="no">—</td><td class="yes">✓</td></tr>
+        <tr><td>Automated Review Generation</td><td class="no">—</td><td class="no">—</td><td class="yes">✓</td></tr>
+        <tr><td>Proactive Client Retention</td><td class="no">—</td><td class="no">—</td><td class="yes">✓</td></tr>
+        <tr><td>Multi-Location Support</td><td class="no">—</td><td class="no">—</td><td class="yes">✓</td></tr>
+        <tr><td>Monthly Strategy Calls</td><td class="no">—</td><td class="no">—</td><td class="yes">✓</td></tr>
+        <tr><td>Dedicated Account Manager</td><td class="no">—</td><td class="no">—</td><td class="yes">✓</td></tr>
+        <tr><td>Support</td><td style="text-align:center;">Email</td><td style="text-align:center;">Email + Chat</td><td style="text-align:center;">Dedicated</td></tr>
+      </tbody>
+    </table>
+    <p style="text-align:center;margin-top:32px;font-size:14px;color:var(--gray-400);">Need more call minutes? Add-on packages available. <a href="contact.html" style="color:var(--orange);font-weight:700;">Talk to us.</a></p>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="faq-section">
+  <div class="c-sm">
+    <div class="sh">
+      <div class="se">FAQ</div>
+      <h2 class="st">Questions We Get All the Time</h2>
+    </div>
+    <div class="faq-list">
+      <div class="faq-item r">
+        <button class="faq-q" onclick="toggleFaq(this)">What's the setup fee for?</button>
+        <div class="faq-a">The setup fee covers your first 30 days of dedicated work: AI training on your business, voice persona configuration, calendar and phone system integration, and optimization based on your first month's call data. It's a one-time investment that ensures your AI is actually smart about your business from day one.</div>
+      </div>
+      <div class="faq-item r">
+        <button class="faq-q" onclick="toggleFaq(this)">What counts as an AI call minute?</button>
+        <div class="faq-a">Every minute your AI receptionist is actively speaking with a caller counts. Voicemail drops, hold time, and after-hours routing do not count. If you exceed your plan limit, additional minutes are billed at $0.75/min (ANSWER/CAPTURE) or $0.50/min (DOMINATE).</div>
+      </div>
+      <div class="faq-item r">
+        <button class="faq-q" onclick="toggleFaq(this)">Can I upgrade or downgrade later?</button>
+        <div class="faq-a">Yes — upgrade instantly at any time. Downgrades take effect at the end of your billing cycle. No penalties, no lock-in.</div>
+      </div>
+      <div class="faq-item r">
+        <button class="faq-q" onclick="toggleFaq(this)">How long does setup take?</button>
+        <div class="faq-a">Most businesses are fully live within 48–72 hours. We handle the technical integration. You approve the AI's voice and personality. That's it.</div>
+      </div>
+      <div class="faq-item r">
+        <button class="faq-q" onclick="toggleFaq(this)">Do you offer a free trial?</button>
+        <div class="faq-a">We offer a free AI audit — we review your call volume and revenue bleed before you spend a dime. After that, we offer a 14-day pilot on any plan so you can see real results before committing.</div>
+      </div>
+      <div class="faq-item r">
+        <button class="faq-q" onclick="toggleFaq(this)">What if I want to cancel?</button>
+        <div class="faq-a">Cancel anytime, no questions asked. No cancellation fees. You'll continue to have access through the end of your paid billing period.</div>
+      </div>
+      <div class="faq-item r">
+        <button class="faq-q" onclick="toggleFaq(this)">What phone systems do you work with?</button>
+        <div class="faq-a">We integrate with RingCentral, Zoom Phone, Google Voice, Grasshopper, and most SIP-based systems. We can also provision a dedicated business number.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-section">
+  <div class="c cta-inner">
+    <h2 class="cta-title">Still Not Sure Which Plan Is Right?</h2>
+    <p class="cta-sub">Book a free AI audit. We'll tell you exactly which plan will get you the fastest results — no fluff.</p>
+    <div class="cta-buttons">
+      <a href="contact.html" class="b bp blg">Book Your Free AI Audit →</a>
+      <a href="services.html" class="b bw blg">See All Services</a>
+    </div>
+  </div>
+</section>
+
+<footer class="f">
+  <div class="f-i">
+    <div class="f-logo">Advantage<span class="a">Desk</span></div>
+    <div class="f-copy">© 2026 Advantage Desk LLC. All rights reserved.</div>
+    <div class="f-links">
+      <a href="index.html">Home</a>
+      <a href="services.html">Services</a>
+      <a href="pricing.html">Pricing</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('v'); });
+}, { threshold: 0.1 });
+document.querySelectorAll('.r, .rs').forEach(el => observer.observe(el));
+
+function toggleMobile() { document.getElementById('mobileMenu').classList.toggle('o'); }
+
+const prices = {
+  answer:   { sm: '$497',   sa: '$397',   mm: '$299', ma: '$239' },
+  capture:  { sm: '$1,497', sa: '$1,197', mm: '$599', ma: '$479' },
+  dominate: { sm: '$2,497', sa: '$1,997', mm: '$999', ma: '$799' },
+  enterprise: { sm: '$5,000+', sa: '$4,000+', mm: '$2,500+', ma: '$2,000+' }
+};
+
+function setBilling(mode) {
+  const t = document.getElementById('billingToggle');
+  const ml = document.getElementById('monthlyLbl');
+  const al = document.getElementById('annualLbl');
+  const sc = document.getElementById('saveChip');
+  const p = prices;
+  if (mode === 'annual') {
+    t.classList.add('on'); al.classList.add('on'); ml.classList.remove('on'); sc.style.display = 'inline';
+    document.getElementById('answer-setup').textContent = p.answer.sa;
+    document.getElementById('answer-monthly').textContent = p.answer.ma;
+    document.getElementById('answer-period').textContent = 'billed annually';
+    document.getElementById('capture-setup').textContent = p.capture.sa;
+    document.getElementById('capture-monthly').textContent = p.capture.ma;
+    document.getElementById('capture-period').textContent = 'billed annually';
+    document.getElementById('dominate-setup').textContent = p.dominate.sa;
+    document.getElementById('dominate-monthly').textContent = p.dominate.ma;
+    document.getElementById('dominate-period').textContent = 'billed annually';
+    document.getElementById('enterprise-setup').textContent = p.enterprise.sa;
+    document.getElementById('enterprise-monthly').textContent = p.enterprise.ma;
+  } else {
+    t.classList.remove('on'); ml.classList.add('on'); al.classList.remove('on'); sc.style.display = 'none';
+    document.getElementById('answer-setup').textContent = p.answer.sm;
+    document.getElementById('answer-monthly').textContent = p.answer.mm;
+    document.getElementById('answer-period').textContent = 'billed monthly';
+    document.getElementById('capture-setup').textContent = p.capture.sm;
+    document.getElementById('capture-monthly').textContent = p.capture.mm;
+    document.getElementById('capture-period').textContent = 'billed monthly';
+    document.getElementById('dominate-setup').textContent = p.dominate.sm;
+    document.getElementById('dominate-monthly').textContent = p.dominate.mm;
+    document.getElementById('dominate-period').textContent = 'billed monthly';
+    document.getElementById('enterprise-setup').textContent = p.enterprise.sm;
+    document.getElementById('enterprise-monthly').textContent = p.enterprise.mm;
+  }
+}
+
+function toggleFaq(btn) {
+  const item = btn.parentElement;
+  const isOpen = item.classList.contains('open');
+  document.querySelectorAll('.faq-item').forEach(f => f.classList.remove('open'));
+  if (!isOpen) item.classList.add('open');
+}
+</script>
+</body>
+</html>
